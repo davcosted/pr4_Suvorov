@@ -1,0 +1,4 @@
+﻿  Suvorov_pr32_pract4.cpp
+C:\Users\st310-08\Documents\Suvorov_pr32_pract4\Suvorov_pr32_pract4\Suvorov_pr32_pract4.cpp(23,11): warning C4305: инициализация: усечение из "double" в "float"
+C:\Users\st310-08\Documents\Suvorov_pr32_pract4\Suvorov_pr32_pract4\Suvorov_pr32_pract4.cpp(24,11): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+  Suvorov_pr32_pract4.vcxproj -> C:\Users\st310-08\Documents\Suvorov_pr32_pract4\x64\Debug\Suvorov_pr32_pract4.exe
